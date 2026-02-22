@@ -1,5 +1,13 @@
 # ADOFAI Macro
 
+> **Disclaimer**
+>
+> Tool này được tạo ra với mục đích **học tập và nghiên cứu** về lập trình, xử lý timing và Win32 API.
+>
+> - Việc dùng macro trong ADOFAI **vi phạm điều khoản sử dụng** của game và có thể bị ban tài khoản nếu dùng trên leaderboard online.
+> - Tác giả **không chịu trách nhiệm** về bất kỳ hậu quả nào phát sinh từ việc sử dụng tool này.
+> - Chỉ dùng cho mục đích cá nhân, offline, hoặc nghiên cứu. **Không dùng để gian lận hoặc đăng tải kết quả lên ranking.**
+
 Macro tự động nhấn phím cho game **A Dance of Fire and Ice**, hỗ trợ tốc độ cao bằng cách xen kẽ nhiều phím.
 
 ---
@@ -204,5 +212,4 @@ Level cũ dùng ký tự thay vì số góc. Macro tự convert:
 | `Không nhận ra phím "X"` | Tên phím sai trong config | Xem bảng tên phím ở trên |
 | Lỗi JSON khi đọc config | Ký tự ẩn trong đường dẫn | Gõ tay đường dẫn, không copy từ Explorer |
 | Macro sai từ đoạn BPM cao | `TriggerFloor` = 0 | Đặt `TriggerFloor` ngay trước đoạn BPM cao |
-
 | Miss nhưng timing đúng | `UserOffsetMs` lệch | Bật `DebugLog` và chỉnh |
