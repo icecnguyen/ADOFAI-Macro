@@ -204,4 +204,5 @@ Level cũ dùng ký tự thay vì số góc. Macro tự convert:
 | `Không nhận ra phím "X"` | Tên phím sai trong config | Xem bảng tên phím ở trên |
 | Lỗi JSON khi đọc config | Ký tự ẩn trong đường dẫn | Gõ tay đường dẫn, không copy từ Explorer |
 | Macro sai từ đoạn BPM cao | `TriggerFloor` = 0 | Đặt `TriggerFloor` ngay trước đoạn BPM cao |
+
 | Miss nhưng timing đúng | `UserOffsetMs` lệch | Bật `DebugLog` và chỉnh |
